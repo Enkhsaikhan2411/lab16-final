@@ -69,6 +69,7 @@ class TicketPricingTest {
 
     @ParameterizedTest
     @CsvSource({
+        "0, 0",
         "5, 0",
         "6, 5000",
         "17, 5000",
